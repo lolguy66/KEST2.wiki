@@ -36,7 +36,7 @@ Xeon®/Pentium®/Celeron® Processors (Socket 1150), og er með inter viftu svo 
 Það er CoolerMaster kassi sem styður axt form factor.
 
 
-Minnið er ssd ég mindi giska 256 eða 128 gb.
+Minnið er ssd ég mindi giska 64 gb.
 
 
 Frekari [upplýsingar.](http://asrock.pc.cdn.bitgravity.com/Manual/B85%20Anniversary.pdf)
